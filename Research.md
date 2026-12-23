@@ -68,6 +68,7 @@ This thermodynamic parameterization technique for neural network training allows
 - PhD student Tobias Froehlich through the DiveIn CDT. Federated Learning: A More Sustainable Alternative to Centralised AI Training? Jointly supervised with Dr. Lauritz Thamsen (main) and Prof. Wim Vanderbauwhede in Computer Science.
 - PhD student Fay Bennedik. Statistical methods for abundance estimation using emerging data types with Prof. McCrea (Lancaster University, main), Prof. Torney (main, University of Glasgow), Prof. Morales (University of Glasgow), Dr. Wallin (Lancaster University) within the [ExaGEO CDT](https://www.exageo.org).
 - PhD student Sílvia da Silva Mourão through the DiveIn CDT. Digital Twins for Coastal Management: Integrating Process-Based Models and Artificial Intelligence to Predict Coastal Evolution. Supervised by: Dr. Dr Paul R. Eizenhöfer (main, Geographical & Earth Sciences), Prof. Larissa Naylor (Geographical & Earth Sciences), and Dr. Zhiwei Gao (Engineering).
+- PhD student Sharare Zolghadr. Compositional Generalisation in Joint-Embedding Predictive Architectures. Co-supervised with Dr. Linus Ericsson (Computing Science UofG).
 - Deploying deep learning for marine biodiversity monitoring with Dr. De Clippele (main, University of Glasgow) and Dr. Smith (University of Copenhagen) within the Leverhulme Programme for Doctoral Training in Ecological Data Science.
 - Two AIMS Ghana MSc in Mathematical Sciences students.
 - Level 4 Projects on neural network optimisation.
