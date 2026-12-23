@@ -36,7 +36,7 @@ Unfortunately the deadline to apply has passed. -->
   
 - The University of Glasgow offers **James McCune Smith scholarships** for black UK domiciled students. More information: [https://www.gla.ac.uk/scholarships/mccune-smith/](https://www.gla.ac.uk/scholarships/mccune-smith/)
   
-- PhD project within the IAPETUS DTP with Dr. Ellen Bowler (British Antarctic Survey), Prof. Phil Stephens (Durham University), Dr. Linus Ericsson (University of Glasgow), and Dr. Peter Fretwell (British Antarctic Survey) on **From Wandering Albatrosses to Hedgehogs: Using AI and Citizen Science to Improve Biodiversity Monitoring under Ground Truth Uncertainty**. [More info](https://iapetus.ac.uk/studentships/biodiversity-monitoring-using-deep-learning-under-ground-truth-uncertainty-supporting-conservation-of-wandering-albatrosses-and-hedgehogs/) <br>
+- PhD project within the IAPETUS DTP with Dr. Ellen Bowler (British Antarctic Survey), Prof. Phil Stephens (Durham University), Dr. Linus Ericsson (University of Glasgow), and Dr. Peter Fretwell (British Antarctic Survey) on **Biodiversity Monitoring Using Deep Learning Under Ground Truth Uncertainty: Supporting Conservation of Wandering Albatrosses and Hedgehogs**. [More info](https://iapetus.ac.uk/studentships/biodiversity-monitoring-using-deep-learning-under-ground-truth-uncertainty-supporting-conservation-of-wandering-albatrosses-and-hedgehogs/) <br>
  For home students: please apply directly via the [https://iapetus.ac.uk/](https://iapetus.ac.uk/) portal by **noon on 5 January 2027**. <br>
   Feel free to contact me if you have any questions. <br>
 <!--There is an Q&A application event by Iapetus on 18 November at 2pm, for which you can sign up [here](https://forms.cloud.microsoft/pages/responsepage.aspx?id=i9hQcmhLKUW-RNWaLYpvlPNPXxVQauVPuTCgU4LGvPJUMElXTVRVM1BFOFI3WVgxTk02R0ZRSVNDWi4u&route=shorturl)-->
@@ -55,7 +55,7 @@ Unfortunately the deadline to apply has passed. -->
 
 <br>
 
-- I am a PhD supervisor within the **DiveIn CDT**. This CDT prioritises diversity and aims to produce transformative interdisciplinary research in various areas, including Net Zero and AI. Application deadline: 31 January 2027. --> <br> 
+- I am a PhD supervisor within the **DiveIn CDT**. This CDT prioritises diversity and aims to produce transformative interdisciplinary research in various areas, including Net Zero and AI. Application deadline: 31 January 2027. <br> 
 It offers fully funded four-year interdisciplinary PhDs starting in September 2027.  <br>
 More information: [DiveIn CDT](https://www.divein.org.uk). <!-- and [my supervisor profile](https://www.divein.org.uk/supervisor/tiffanyvlaar/)--> <br>
 If you have been accepted onto the CDT, please do not hesitate to reach out to me if you are interested in my work.
