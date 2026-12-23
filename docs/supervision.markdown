@@ -21,7 +21,7 @@ Please feel free to email me about the opportunities below. In your email includ
 
 **Opportunities**
 
-- PhD projects on *mathematics of deep learning*.
+- PhD projects on **mathematics of deep learning**.
   
 - PhD project within [NetGAIN](https://netgain.wp.st-andrews.ac.uk) with Prof. Phil Stephens (Durham University), Dr. Thomas Hodgson (CreditNature), and Prof. Colin Torney (University of Glasgow) **Towards increased confidence and public engagement in targeted AI-based frameworks for biodiversity monitoring**. <br> Deadline to apply: 31 January 2027. <br> Non-academic partners: CreditNature, National Trust.  <br>
 [More information][https://www.findaphd.com/phds/project/towards-increased-confidence-and-public-engagement-in-targeted-ai-based-frameworks-for-biodiversity-monitoring/?p193335](https://www.findaphd.com/phds/project/towards-increased-confidence-and-public-engagement-in-targeted-ai-based-frameworks-for-biodiversity-monitoring/?p204524)
