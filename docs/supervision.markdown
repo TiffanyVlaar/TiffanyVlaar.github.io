@@ -23,8 +23,8 @@ Please feel free to email me about the opportunities below. In your email includ
 
 - PhD projects on *mathematics of deep learning*.
   
-<!--- PhD project within [NetGAIN](https://netgain.wp.st-andrews.ac.uk) with Prof. Phil Stephens (Durham University), Dr. Thomas Hodgson (CreditNature), Joel Sellors-Moore (National Trust), and Prof. Colin Torney (University of Glasgow) *Towards increased confidence and public engagement in targeted AI-based frameworks for biodiversity monitoring*. <!-- <br> Deadline: **noon, 26 June**. Unfortunately open to home applicants only. <br> Non-academic partners: CreditNature, National Trust. Applications will open in a few months. <br> -->
-<!--[More information](https://www.findaphd.com/phds/project/towards-increased-confidence-and-public-engagement-in-targeted-ai-based-frameworks-for-biodiversity-monitoring/?p193335)-->
+- PhD project within [NetGAIN](https://netgain.wp.st-andrews.ac.uk) with Prof. Phil Stephens (Durham University), Dr. Thomas Hodgson (CreditNature), and Prof. Colin Torney (University of Glasgow) *Towards increased confidence and public engagement in targeted AI-based frameworks for biodiversity monitoring*. <br> Deadline to apply: 31 January 2027. <br> Non-academic partners: CreditNature, National Trust.  <br> -->
+[More information][https://www.findaphd.com/phds/project/towards-increased-confidence-and-public-engagement-in-targeted-ai-based-frameworks-for-biodiversity-monitoring/?p193335](https://www.findaphd.com/phds/project/towards-increased-confidence-and-public-engagement-in-targeted-ai-based-frameworks-for-biodiversity-monitoring/?p204524)
 
 - A PhD project on **Scalable Deep Learning for Biodiversity Monitoring under Real-World Constraints** within the ExaGEO CDT with Prof. Rachel McCrea (Lancaster University), Prof. Colin Torney, and Dr. Paul Eizenhöfer (University of Glasgow). In collaboration with: Dr Dinesh Bhatia and Dr Henrik Hesse from Project Firefly (RMIT Vietnam, Chiang Mai University and the
 University of Glasgow Singapore). <br>
@@ -37,10 +37,9 @@ Unfortunately the deadline to apply has passed. -->
 - The University of Glasgow offers *James McCune Smith scholarships* for black UK domiciled students. More information: [https://www.gla.ac.uk/scholarships/mccune-smith/](https://www.gla.ac.uk/scholarships/mccune-smith/)
   
 - PhD project within the IAPETUS DTP with Dr. Ellen Bowler (British Antarctic Survey), Prof. Phil Stephens (Durham University), Dr. Linus Ericsson (University of Glasgow), and Dr. Peter Fretwell (British Antarctic Survey) on *From Wandering Albatrosses to Hedgehogs: Using AI and Citizen Science to Improve Biodiversity Monitoring under Ground Truth Uncertainty*. [More info](https://iapetus.ac.uk/studentships/biodiversity-monitoring-using-deep-learning-under-ground-truth-uncertainty-supporting-conservation-of-wandering-albatrosses-and-hedgehogs/) <br>
- To apply: Send me a CV and motivation by **7 December**. Early applications are strongly encouraged.
-  For home students: please apply directly via the [https://iapetus.ac.uk/](https://iapetus.ac.uk/) portal by **noon on 5 January 2027**. <br>
+ For home students: please apply directly via the [https://iapetus.ac.uk/](https://iapetus.ac.uk/) portal by **noon on 5 January 2027**. <br>
   Feel free to contact me if you have any questions. <br>
-There is an Q&A application event by Iapetus on 18 November at 2pm, for which you can sign up [here](https://forms.cloud.microsoft/pages/responsepage.aspx?id=i9hQcmhLKUW-RNWaLYpvlPNPXxVQauVPuTCgU4LGvPJUMElXTVRVM1BFOFI3WVgxTk02R0ZRSVNDWi4u&route=shorturl)
+<!--There is an Q&A application event by Iapetus on 18 November at 2pm, for which you can sign up [here](https://forms.cloud.microsoft/pages/responsepage.aspx?id=i9hQcmhLKUW-RNWaLYpvlPNPXxVQauVPuTCgU4LGvPJUMElXTVRVM1BFOFI3WVgxTk02R0ZRSVNDWi4u&route=shorturl)-->
 
 <div style="display: flex; align-items: center;">
   <img src="/docs/hedgehog.png" width="400" style="margin-right: 15px;"/>
