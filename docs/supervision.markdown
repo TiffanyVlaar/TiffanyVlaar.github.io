@@ -80,6 +80,7 @@ If you have been accepted onto the CDT, please do not hesitate to reach out to m
 - Tobias Froehlich through the DiveIn CDT. Federated Learning: A More Sustainable Alternative to Centralised AI Training? Jointly supervised with Dr. Lauritz Thamsen (main) and Prof. Wim Vanderbauwhede in Computer Science.
 - Fay Bennedik. Statistical methods for abundance estimation using emerging data types with Prof. McCrea (Lancaster University, main), Prof. Torney (main, University of Glasgow), Prof. Morales (University of Glasgow), Dr. Wallin (Lancaster University) within the [ExaGEO CDT](https://www.exageo.org).
 - Sílvia da Silva Mourão through the DiveIn CDT. Digital Twins for Coastal Management: Integrating Process-Based Models and Artificial Intelligence to Predict Coastal Evolution. Supervised by: Dr. Paul R. Eizenhöfer (main, Geographical & Earth Sciences), Prof. Larissa Naylor (Geographical & Earth Sciences), and Dr. Zhiwei Gao (Engineering).
+- Sharare Zolghadr. Compositional Generalisation in Joint-Embedding Predictive Architectures. Co-supervised with Dr. Linus Ericsson (Computing Science UofG).
 - A PhD project on Using AI to understand spatial and temporal change in marine ecosystems within the [Leverhulme Programme for Doctoral Training in Ecological Data Science](https://ecological-data-science.github.io/) with Dr. Laurence De Clippele (University of Glasgow). 
 
 <img src="/docs/DeClippele.jpg" width="400"/>
