@@ -23,7 +23,7 @@ Please feel free to email me about the opportunities below. In your email includ
 
 - PhD projects on **mathematics of deep learning**.
   
-- PhD project within [NetGAIN](https://netgain.wp.st-andrews.ac.uk) with Prof. Phil Stephens (Durham University), Dr. Thomas Hodgson (CreditNature), and Prof. Colin Torney (University of Glasgow) **Towards increased confidence and public engagement in targeted AI-based frameworks for biodiversity monitoring**. <br> Deadline to apply: 31 January 2027. <br> Non-academic partners: CreditNature, National Trust.  <br>
+- PhD project within [NetGAIN](https://netgain-dfa.org) with Prof. Phil Stephens (Durham University), Dr. Thomas Hodgson (CreditNature), and Prof. Colin Torney (University of Glasgow) on **Towards increased confidence and public engagement in targeted AI-based frameworks for biodiversity monitoring**. <br> Deadline to apply: 31 January 2027. <br> Non-academic partners: CreditNature, National Trust.  <br>
 [More information][https://www.findaphd.com/phds/project/towards-increased-confidence-and-public-engagement-in-targeted-ai-based-frameworks-for-biodiversity-monitoring/?p193335](https://www.findaphd.com/phds/project/towards-increased-confidence-and-public-engagement-in-targeted-ai-based-frameworks-for-biodiversity-monitoring/?p204524)
 
 - A PhD project on **Scalable Deep Learning for Biodiversity Monitoring under Real-World Constraints** within the ExaGEO CDT with Prof. Rachel McCrea (Lancaster University), Prof. Colin Torney, and Dr. Paul Eizenhöfer (University of Glasgow). In collaboration with: Dr Dinesh Bhatia and Dr Henrik Hesse from Project Firefly (RMIT Vietnam, Chiang Mai University and the
